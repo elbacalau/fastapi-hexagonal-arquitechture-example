@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-jose[cryptography]
+passlib[bcrypt]
+pydantic
+python-multipart
+sqlalchemy
+alembic
+python-dotenv==1.2.2
+pymysql
